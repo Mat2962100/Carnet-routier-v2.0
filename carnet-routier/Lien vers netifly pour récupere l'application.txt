@@ -1,3 +1,0 @@
-Liens vers netifly : 
-
-https://app.netlify.com/projects/carnet-routier-v2-0/overview
